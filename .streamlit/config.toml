@@ -1,0 +1,18 @@
+[theme]
+font = "'Public Sans':https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap, sans-serif"
+baseRadius = "4px"
+metricValueFontWeight = 600
+
+[theme.light]
+primaryColor = "#a11f34"
+backgroundColor = "#fbfbfc"
+secondaryBackgroundColor = "#eff0f2"
+textColor = "#1c1d21"
+borderColor = "#d5d7dc"
+
+[theme.dark]
+primaryColor = "#f08a8a"
+backgroundColor = "#17181b"
+secondaryBackgroundColor = "#222428"
+textColor = "#ececef"
+borderColor = "#3b3e45"
